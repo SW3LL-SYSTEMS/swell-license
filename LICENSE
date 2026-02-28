@@ -1,0 +1,497 @@
+Swell Public License
+Version 1.0
+
+===========================================================================
+
+1. Definitions
+
+1.1. "Contributor"
+    means each individual or legal entity that creates, contributes to the
+    creation of, or owns Covered Software.
+
+1.2. "Contributor Version"
+    means the combination of the Contributions of others (if any) used by
+    a Contributor and that particular Contributor's Contribution.
+
+1.3. "Contribution"
+    means Covered Software of a particular Contributor.
+
+1.4. "Covered Software"
+    means Source Code Form to which the initial Contributor has attached
+    the notice in Exhibit A, the Executable Form of such Source Code Form,
+    and Modifications of such Source Code Form, in each case including
+    portions thereof.
+
+1.5. "Incompatible With Secondary Licenses"
+    means
+
+    (a) that the initial Contributor has attached the notice described in
+        Exhibit B to the Covered Software; or
+
+    (b) that the Covered Software was made available under the terms of
+        version 1.0 of this License only, and no subsequent version of
+        this License.
+
+1.6. "Executable Form"
+    means any form of the work other than Source Code Form.
+
+1.7. "Larger Work"
+    means a work that combines Covered Software with other material, in a
+    separate file or files, that is not Covered Software.
+
+1.8. "License"
+    means this document.
+
+1.9. "Licensee"
+    means You.
+
+1.10. "Modifications"
+    means any of the following:
+
+    (a) any file in Source Code Form that results from an addition to,
+        deletion from, or modification of the contents of Covered
+        Software; or
+
+    (b) any new file in Source Code Form that contains any Covered
+        Software.
+
+1.11. "Patent Claims" of a Contributor
+    means any patent claim(s), including without limitation, method,
+    process, and apparatus claims, in any patent Licensable by such
+    Contributor that would be infringed, but for the grant of the License,
+    by the making, using, selling, offering for sale, having made,
+    importing, or transferring of either its Contributions or its
+    Contributor Version.
+
+1.12. "Secondary License"
+    means either the GNU General Public License, Version 2.0, the GNU
+    Lesser General Public License, Version 2.1, the GNU Affero General
+    Public License, Version 3.0, or any later versions of those licenses.
+
+1.13. "Source Code Form"
+    means the form of the work preferred for making modifications.
+
+1.14. "You" (or "Your")
+    means an individual or a legal entity exercising rights under this
+    License. For legal entities, "You" includes any entity that controls,
+    is controlled by, or is under common control with You. For purposes of
+    this definition, "control" means (a) the power, direct or indirect, to
+    cause the direction or management of such entity, whether by contract
+    or otherwise, or (b) ownership of more than fifty percent (50%) of the
+    outstanding shares or beneficial ownership of such entity.
+
+1.15. "Commercial Use"
+    means use of the Covered Software by a for-profit person or entity in
+    any manner that directly or indirectly generates Net Revenue, including
+    but not limited to: incorporating the Covered Software into a product
+    or service offered for sale, using the Covered Software to operate a
+    revenue-generating platform or application, or distributing the Covered
+    Software as part of a commercial offering.
+
+1.16. "Net Revenue"
+    means gross revenue attributable to a product or service that
+    incorporates, uses, or is built upon the Covered Software, minus only
+    the direct costs of providing that specific product or service,
+    including but not limited to: hosting and infrastructure costs,
+    payment processing fees, third-party service fees directly associated
+    with delivery, and cost of goods sold. Net Revenue does not deduct
+    general overhead, salaries, marketing expenses, taxes, or other
+    indirect business costs.
+
+1.17. "Non-Commercial Use"
+    means any use of the Covered Software that is not Commercial Use,
+    including personal projects, academic research, educational use, and
+    use by non-profit organizations in furtherance of their non-profit
+    mission.
+
+1.18. "Swell Foundation"
+    means the non-profit organization designated by SW3LL Systems to
+    receive Contribution Payments under Section 4 of this License. Payment
+    details and contact information are available at:
+    [PLACEHOLDER: swellfoundation.org — to be updated when the Swell
+    Foundation is formally established as a 501(c)(3) organization].
+
+1.19. "Contribution Payment"
+    means a payment made to the Swell Foundation as required under
+    Section 4 of this License.
+
+===========================================================================
+
+2. License Grants and Conditions
+
+2.1. Grants
+
+Each Contributor hereby grants You a world-wide, royalty-free,
+non-exclusive license:
+
+(a) under intellectual property rights (other than patent or trademark)
+    Licensable by such Contributor to use, reproduce, make available,
+    modify, display, perform, distribute, and otherwise exploit its
+    Contributions, either on an unmodified basis, with Modifications, or
+    as part of a Larger Work; and
+
+(b) under Patent Claims of such Contributor to make, use, sell, offer for
+    sale, have made, import, and otherwise transfer either its
+    Contributions or its Contributor Version.
+
+2.2. Effective Date
+
+The licenses granted in Section 2.1 with respect to any Contribution
+become effective for each Contribution on the date the Contributor first
+distributes such Contribution.
+
+2.3. Limitations on Grant Scope
+
+The licenses granted in this Section 2 are the only rights granted under
+this License. No additional rights or licenses will be implied from the
+distribution or licensing of Covered Software under this License.
+Notwithstanding Section 2.1(b) above, no patent license is granted by a
+Contributor:
+
+(a) for any code that a Contributor has removed from Covered Software; or
+
+(b) for infringements caused by: (i) Your and any other third party's
+    modifications of Covered Software, or (ii) the combination of its
+    Contributions with other software (except as part of its Contributor
+    Version); or
+
+(c) under Patent Claims infringed by Covered Software in the absence of
+    its Contributions.
+
+This License does not grant any rights in the trademarks, service marks,
+or logos of any Contributor (except as may be necessary to comply with
+the notice requirements in Section 3.4).
+
+2.4. Subsequent Licenses
+
+No Contributor makes additional grants as a result of Your choice to
+distribute the Covered Software under a subsequent version of this
+License (see Section 10.2) or under the terms of a Secondary License (if
+permitted under the terms of Section 3.3).
+
+2.5. Representation
+
+Each Contributor represents that the Contributor believes its
+Contributions are its original creation(s) or it has sufficient rights to
+grant the rights to its Contributions conveyed by this License.
+
+2.6. Fair Use
+
+This License is not intended to limit any rights You have under
+applicable copyright doctrines of fair use, fair dealing, or other
+equivalents.
+
+2.7. Conditions
+
+Sections 3, 4, and 6 define conditions of the licenses granted in
+Section 2.1. If You choose to distribute Covered Software, You must
+comply with Sections 3 and 4. If You engage in Commercial Use, You must
+comply with Section 4. If Your application of the Covered Software does
+not comply with the conditions of this License, then all rights granted to
+You in Section 2 are immediately terminated.
+
+===========================================================================
+
+3. Distribution Responsibilities
+
+3.1. Availability of Source Code
+
+Any Covered Software that You distribute or otherwise make available in
+Executable Form must also be made available in Source Code Form and that
+Source Code Form must be distributed only under the terms of this
+License. You must include or refer to this License in any Covered
+Software in Source Code Form that You distribute or otherwise make
+available. You must not attempt to alter or restrict the recipients'
+rights in the Source Code Form.
+
+3.2. Modifications
+
+If You create software not governed by this License, and You want to
+create a new license for such software, You may create and use a
+modified version of this License if You rename the license and remove
+any references to the name of this License or SW3LL Systems (except to
+note that such modified license differs from this License).
+
+3.3. Distribution of a Larger Work
+
+You may create and distribute a Larger Work under terms of Your choice,
+provided that You also comply with the requirements of this License for
+the Covered Software. If the Larger Work is a combination of Covered
+Software with a work governed by one or more Secondary Licenses, and the
+Covered Software is not Incompatible With Secondary Licenses, this License
+permits You to additionally distribute such Covered Software under the
+terms of such Secondary License(s), so that the recipient of the Larger
+Work may, at their option, further distribute the Covered Software under
+the terms of either this License or such Secondary License(s).
+
+3.4. Notices
+
+You may not remove or alter the substance of any license notices
+(including copyright notices, patent notices, disclaimers of warranty, or
+limitations of liability) contained within the Source Code Form of the
+Covered Software, except that You may alter any license notices to the
+extent required to remedy known factual inaccuracies.
+
+3.5. Application of Additional Terms
+
+You may choose to offer, and to charge a fee for, warranty, support,
+indemnity or other liability obligations and/or rights consistent with
+this License. However, in accepting such obligations, You may act only
+on Your own behalf and on Your sole responsibility, not on behalf of any
+other Contributor. You must make it absolutely clear that any such
+warranty, support, indemnity, or liability obligation is offered by You
+alone, and You hereby agree to indemnify every Contributor for any
+liability incurred by such Contributor as a result of warranty, support,
+indemnity or liability terms You offer. You may include additional
+disclaimers of warranty and limitations of liability specific to any
+jurisdiction.
+
+===========================================================================
+
+4. Swell Foundation Contribution
+
+4.1. Obligation
+
+Any Licensee engaged in Commercial Use of the Covered Software must
+contribute five percent (5%) of Net Revenue to the Swell Foundation.
+This obligation applies to Net Revenue from any product, service, or
+offering that incorporates, uses, or is built upon the Covered Software,
+regardless of whether the Covered Software is the primary component of
+that product or service.
+
+4.2. Exemptions
+
+The following are exempt from the obligation in Section 4.1:
+
+(a) Non-profit organizations that are tax-exempt under applicable law
+    (including, but not limited to, organizations qualifying under
+    Section 501(c)(3) of the United States Internal Revenue Code or
+    equivalent status under the laws of another jurisdiction), provided
+    that the Covered Software is used in furtherance of such organization's
+    non-profit mission and not to generate commercial revenue;
+
+(b) Any Licensee or entity whose cumulative Net Revenue attributable to
+    products or services using the Covered Software does not exceed ten
+    thousand United States dollars (USD $10,000) in any single calendar
+    year; and
+
+(c) Any Non-Commercial Use.
+
+4.3. Payment Schedule
+
+Contribution Payments must be made annually. Payments are due within
+ninety (90) days following the end of each calendar year (January 1
+through December 31), or at the Licensee's election, within ninety (90)
+days following the end of the Licensee's fiscal year, provided that the
+Licensee applies this election consistently from year to year.
+
+Payment shall be made to the Swell Foundation at:
+
+    [PLACEHOLDER]
+    The Swell Foundation
+    EIN: [TO BE ASSIGNED]
+    Address: [TO BE PROVIDED]
+    Payment instructions: [swellfoundation.org]
+
+SW3LL Systems will update the payment instructions at the repository
+where this License is published (github.com/SW3LL-SYSTEMS/swell-license)
+when the Swell Foundation is formally established.
+
+4.4. Records and Reporting
+
+Any Licensee subject to Section 4.1 must:
+
+(a) maintain reasonable books and records sufficient to calculate and
+    verify Net Revenue attributable to Covered Software for each year
+    in which Commercial Use occurs; and
+
+(b) upon written request by SW3LL Systems or the Swell Foundation,
+    provide a written statement setting forth the calculation of Net
+    Revenue and the corresponding Contribution Payment for any year in
+    which Commercial Use occurred within the prior three (3) years.
+
+Such records shall be maintained for a minimum of three (3) years
+following the end of the year to which they relate.
+
+4.5. Good Faith Allocation
+
+Where it is not practicable to precisely attribute Net Revenue to the
+Covered Software as distinct from other components of a product or
+service, the Licensee shall make a good-faith, reasonable allocation of
+Net Revenue attributable to the Covered Software and apply the five
+percent (5%) obligation to that allocated amount. Licensees are encouraged
+to document their allocation methodology.
+
+4.6. Failure to Contribute
+
+Failure by a Licensee subject to Section 4.1 to make required
+Contribution Payments in accordance with this Section 4 constitutes a
+material breach of this License. Upon such breach:
+
+(a) All rights granted to You under Section 2 terminate automatically;
+
+(b) Termination is subject to the cure provisions of Section 6.2; and
+
+(c) SW3LL Systems or the Swell Foundation may pursue any and all
+    remedies available at law or in equity to recover unpaid
+    Contribution Payments.
+
+===========================================================================
+
+5. Inability to Comply Due to Statute or Regulation
+
+If it is impossible for You to comply with any of the terms of this
+License with respect to some or all of the Covered Software due to
+statute, judicial order, or regulation, then You must: (a) comply with
+the terms of this License to the maximum extent possible; and (b)
+describe the limitations and the code they affect. Such description must
+be placed in a text file included with all distributions of the Covered
+Software under this License. Except to the extent prohibited by statute
+or regulation, such description must be sufficiently detailed for a
+recipient of ordinary skill to be able to understand it.
+
+With respect to Section 4, if applicable law prohibits or materially
+restricts the ability to make Contribution Payments to the Swell
+Foundation, the Licensee must promptly notify SW3LL Systems in writing
+and work in good faith with SW3LL Systems to reach a compliant
+arrangement that achieves, to the greatest extent practicable, the
+intent of Section 4.
+
+===========================================================================
+
+6. Termination
+
+6.1. The rights granted under this License will terminate automatically
+if You fail to comply with any of its terms. However, if You become
+compliant, then the rights granted under this License from a particular
+Contributor are reinstated (a) provisionally, unless and until such
+Contributor explicitly and finally terminates Your grants, and (b) on an
+ongoing basis, if such Contributor fails to notify You of the
+non-compliance by some reasonable means prior to sixty (60) days after
+You have come back into compliance. Moreover, Your grants from a
+particular Contributor are reinstated on an ongoing basis if such
+Contributor notifies You of the non-compliance by some reasonable means,
+this is the first time You have received notice of non-compliance with
+this License from such Contributor, and You become compliant prior to
+thirty (30) days after Your receipt of the notice.
+
+6.2. If You initiate litigation against any entity by asserting a patent
+infringement claim (excluding declaratory judgment actions,
+counter-claims, and cross-claims) alleging that a Contributor Version
+directly or indirectly infringes any patent, then the rights granted to
+You by any and all Contributors for the Covered Software under Section 2
+of this License shall terminate.
+
+6.3. In the event of termination under Sections 6.1 or 6.2, all end user
+license agreements (excluding distributors and resellers) which have been
+validly granted by You or Your distributors under this License prior to
+termination shall survive termination.
+
+===========================================================================
+
+7. Disclaimer of Warranty
+
+Covered Software is provided under this License on an "as is" basis,
+without warranty of any kind, either expressed, implied, or statutory,
+including, without limitation, warranties that the Covered Software is
+free of defects, merchantable, fit for a particular purpose or
+non-infringing. The entire risk as to the quality and performance of
+the Covered Software is with You. Should any Covered Software prove
+defective in any respect, You (not any Contributor) assume the cost of
+any necessary servicing, repair, or correction. This disclaimer of
+warranty constitutes an essential part of this License. No use of any
+Covered Software is authorized under this License except under this
+disclaimer.
+
+===========================================================================
+
+8. Limitation of Liability
+
+Under no circumstances and under no legal theory, whether tort (including
+negligence), contract, or otherwise, shall any Contributor, or anyone who
+distributes Covered Software as permitted above, be liable to You for any
+direct, indirect, special, incidental, or consequential damages of any
+character including, without limitation, damages for lost profits, loss of
+goodwill, work stoppage, computer failure or malfunction, or any and all
+other commercial damages or losses, even if such party shall have been
+informed of the possibility of such damages. This limitation of liability
+shall not apply to liability for death or personal injury resulting from
+such party's negligence to the extent applicable law prohibits such
+limitation. Some jurisdictions do not allow the exclusion or limitation of
+incidental or consequential damages, so this exclusion and limitation may
+not apply to You.
+
+===========================================================================
+
+9. Litigation
+
+Any litigation relating to this License may be brought only in the courts
+of a jurisdiction where the defendant maintains its principal place of
+business and such litigation shall be governed by laws of that
+jurisdiction, without reference to its conflict-of-law provisions.
+Nothing in this Section shall prevent a party's ability to bring
+cross-claims or counter-claims.
+
+===========================================================================
+
+10. Miscellaneous
+
+10.1. This License represents the complete agreement concerning the
+subject matter hereof. If any provision of this License is held to be
+unenforceable, such provision shall be reformed only to the extent
+necessary to make it enforceable. Any law or regulation which provides
+that the language of a contract shall be construed against the drafter
+shall not be used to construe this License against a Contributor.
+
+10.2. Versions of the License
+
+10.2.1. New Versions
+
+SW3LL Systems is the license steward. Except as provided in Section
+10.2.3, no one other than the license steward has the right to modify or
+publish new versions of this License. Each version will be given a
+distinguishing version number.
+
+10.2.2. Effect of New Versions
+
+You may distribute the Covered Software under the terms of the version
+of the License under which You originally received the Covered Software,
+or under the terms of any subsequent version published by the license
+steward. Future versions will not reduce the Contribution Payment
+obligation established in Section 4, though specific details (such as
+payment methods or the designated non-profit recipient) may be updated
+to reflect the evolving structure of the Swell Foundation.
+
+10.2.3. Modified Versions
+
+If you create software not governed by this License, and you want to
+create a new license for such software, you may create and use a modified
+version of this License if you rename the license and remove any
+references to "SW3LL Systems," "Swell Foundation," or "Swell Public
+License," and modify Section 4 to reflect your own contribution terms.
+
+10.3. SW3LL Systems may publish revised and/or new versions of the Swell
+Public License from time to time. Such new versions will be similar in
+spirit to the present version but may differ in detail to address new
+problems or concerns.
+
+10.4. No Implied Endorsement
+
+Use of the Covered Software under this License does not imply any
+endorsement, sponsorship, or affiliation with SW3LL Systems or the Swell
+Foundation.
+
+===========================================================================
+
+Exhibit A - Source Code Form License Notice
+
+This Source Code Form is subject to the terms of the Swell Public
+License, v. 1.0. If a copy of the SPL was not distributed with this
+file, You can obtain one at github.com/SW3LL-SYSTEMS/swell-license.
+
+===========================================================================
+
+Exhibit B - "Incompatible With Secondary Licenses" Notice
+
+This Source Code Form is "Incompatible With Secondary Licenses", as
+defined by the Swell Public License, v. 1.0.
